@@ -1,0 +1,27 @@
+sampler: ddim-pnp
+steps: 1000
+noise_schedule: linear
+model_mean_type: epsilon 
+model_var_type: learned_range
+dynamic_threshold: False
+clip_denoised: False
+rescale_timesteps: True
+timestep_respacing: 50
+
+# new
+seed: 202410
+sparsity: 17
+check_point: "./ddpm-sparse/0329_mid_16_18/999.pt"
+model: "1d_mid"
+
+
+params:
+  eta_max: 0.27
+  eta_min: 0.05
+
+  # eta_max: 0.27
+  # eta_min: 0.05
+
+  # 调整k效果比较明显
+  k_start: 4
+  k: 12

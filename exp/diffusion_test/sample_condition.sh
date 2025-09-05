@@ -1,0 +1,1 @@
+python sample_condition.py --diffusion_config ./config/diffusion_config_pnp.yaml --task_config ./config/complexdot_config_pnp.yaml

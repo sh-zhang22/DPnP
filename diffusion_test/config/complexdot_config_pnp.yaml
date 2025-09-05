@@ -1,0 +1,23 @@
+conditioning:
+  method: ps+
+  params:
+    scale: 0.02
+    reg: 50
+    multiplier: 0.25
+  
+  # initializer:
+  #   method: lgd
+  #   params:
+  #     scale: 400.
+    # Changing this to True sometimes improves the performance for phase retrieval
+
+
+
+measurement:
+  operator:
+    name: complexdot
+    measurement_path: ./test_measurement2.npy
+
+  noise: 
+    name: gaussian
+    sigma: 1
